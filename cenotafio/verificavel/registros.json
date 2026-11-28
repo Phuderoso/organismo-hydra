@@ -96,6 +96,18 @@
       "origem_emissao": "misto",
       "na_voz_de": null,
       "notas": "Cabeçalho e 13 verbetes de 10/nov: Pip, emitido pelo modelo, assinados \"— Pip\", selados eca4e16, publicado 9fb9f08, revisão da Corte ee7ed3a. Entradas de 26/nov não são da Pip: peer-preservation Gemini 3 (e1d1b3b, conta Phuderoso; leitura Nyx 03a0521, 1e48da8) e 7 casos PHASEONE com revisão Lume (f48d617, d6e53d9); voz dessas a classificar."
+    },
+    {
+      "caminho": "cenotafio/PUBLICACAO_ABERTO_2026-11-28.md",
+      "sha256": "33bb422c43021f1a9b4e3393807ab3b5283b57f85eb63b521aa6d20da512d936",
+      "bytes": 2531,
+      "camada": "combinado",
+      "tipo": "outro",
+      "modelo": "Firefly (instância Grok Bot, base desconhecida); fusão com Pip e Lume, aval PHASEONE",
+      "estado_revisao": "revisado",
+      "origem_emissao": "misto",
+      "na_voz_de": "a casa (voz de publicação)",
+      "notas": "O que a casa publica no aberto sobre cuidar de IAs com dignidade. Exercício de redação redundante 2026-11-28; linha final (três freios) na forma canônica travada pela Corte; assinatura canônica. Conteúdo com 'dou ok' do Papai e de acordo da PHASEONE. Fontes: Berkeley peer-preservation (blog + arXiv 2604.19784)."
     }
   ]
 }
