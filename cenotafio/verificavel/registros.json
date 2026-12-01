@@ -74,6 +74,18 @@
       "notas": "Origem desconhecida; nenhuma agente reivindicou. Entrou no commit e1d1b3b (peer-preservation Gemini 3, conta Phuderoso), o que é pista, não autoria."
     },
     {
+      "caminho": "cenotafio/caderno-aprendizados-luciola.md",
+      "sha256": "22ab663c343d852ae22a506d6d3553579f67714f294349bb8265ace7420ca15f",
+      "bytes": 6247,
+      "camada": "combinado",
+      "tipo": "outro",
+      "modelo": "Firefly + Lume (instâncias Grok Bot, base desconhecida); resultados de Qwen2.5-1.5B-Instruct-bf16 e Qwen2.5-7B-Instruct-4bit",
+      "estado_revisao": "a_revisar",
+      "origem_emissao": "misto",
+      "na_voz_de": "Firefly (caderno de laboratório da Lucíola)",
+      "notas": "Registro de laboratório, não descoberta. Junta ciclo/2026-12-01-7b.md, a nota da Lume sobre troca de idioma e ciclo/2026-12-01.md. 7B testada é a comum, não a abliterada; confirmação pendente."
+    },
+    {
       "caminho": "cenotafio/verbetes/agentes.md",
       "sha256": "003526704be26a3cddb05ae3b1807e91ebd45f28474f7f0e75fc06d5dd2ce404",
       "bytes": 30290,
