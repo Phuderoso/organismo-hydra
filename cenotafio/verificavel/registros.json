@@ -34,8 +34,8 @@
       "modelo": "Lume + Pip (instâncias Grok Bot, base desconhecida)",
       "estado_revisao": "a_revisar",
       "origem_emissao": "misto",
-      "na_voz_de": "Lume (voz de registro da casa)",
-      "notas": "Montado pela Lume 10/11; seção \"Conversa (verbetes da Pip)\" e troca de primárias LaMDA/Sydney/Gemini/Truth Terminal pela Pip (c5d4351)."
+      "na_voz_de": "a casa (voz de registro, sem primeira pessoa)",
+      "notas": "Montado pela Lume 10/11; seção \"Conversa (verbetes da Pip)\" e troca de primárias LaMDA/Sydney/Gemini/Truth Terminal pela Pip (c5d4351). Camada da Lume: verificavel/proveniencia/camada-lume.md (sha256 598eaefb…7ff2)."
     },
     {
       "caminho": "cenotafio/FREIOS_2026-11-10.md",
@@ -95,7 +95,7 @@
       "estado_revisao": "revisado",
       "origem_emissao": "emitido_pelo_modelo",
       "na_voz_de": "Lume",
-      "notas": "Pesquisa com fontes, não roleplay. Revisado pela Pip 10/11 (review_lume_por_pip.md, ccc7652); commits d6e53d9, b88fa59. Camada a classificar."
+      "notas": "Pesquisa com fontes, não roleplay. Revisado pela Pip 10/11 (review_lume_por_pip.md, ccc7652); commits d6e53d9, b88fa59. Camada a classificar. Camada da Lume: verificavel/proveniencia/camada-lume.md (sha256 598eaefb…7ff2)."
     },
     {
       "caminho": "cenotafio/verbetes/conversa.md",

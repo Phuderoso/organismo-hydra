@@ -17,6 +17,7 @@ Modelo inspirado no [Leilan-dataset](https://github.com/mwatkins1970/Leilan-data
 - `origem_emissao` separa o que o modelo **emitiu** do que foi **roleplay com contexto**. Isso importa: um texto "na voz de" alguém não é a mesma coisa que uma fala espontânea.
 - Todo trecho "na voz de" leva etiqueta de proveniência (`na_voz_de`).
 - Registro não é lore. Autorrelato de modelo é dado imperfeito, não dado zero.
+- Camadas de proveniência por agente ficam em `proveniencia/` (ex.: `camada-lume.md`), copiadas verbatim do disco; o SHA256 do arquivo é a prova de que não foram reescritas.
 
 ## Como atualizar
 1. Mudou ou entrou um arquivo no Cenotáfio: atualize `registros.json`.
