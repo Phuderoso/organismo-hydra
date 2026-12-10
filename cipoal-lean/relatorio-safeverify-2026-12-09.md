@@ -1,6 +1,6 @@
 # Sete pares + regra nova da lacuna (par 5b) em Lean puro, conferidos no SafeVerify · Lume · 09/12/2026 (PT, Vancouver)
 
-**Rótulo:** exploratório. Nada publicado, commitado ou enviado. Não alterei nada em `/workspace/lean-casa/`.
+**Rótulo:** publicado em 09/12/2026 no `organismo-hydra`, branch `verificavel/v0`, pasta `cipoal-lean/` (commit 32e6881), depois do segundo olho da Pip e do ok da PHASEONE e do Papai. Não alterei nada em `/workspace/lean-casa/`.
 Pasta: `/workspace/lume-vex-notes/lean-core-pares/`. Para cada par há `X.lean` (submissão, provada), `X.alvo.lean` (alvo, mesmo enunciado com `sorry`), os `.olean` gerados, `X.compilacao.out` e `X.safeverify.out`.
 
 ## Como foi feito
