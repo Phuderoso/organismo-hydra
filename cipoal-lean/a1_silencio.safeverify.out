@@ -1,0 +1,14 @@
+Currently running on Lean v4.36.0
+Running SafeVerify on target file: a1_silencio.alvo.olean and submission file: a1_silencio.olean.
+------------------
+Replaying a1_silencio.alvo.olean
+Finished setting up the environment.
+Finished replay. Found 4 declarations.
+------------------
+Replaying a1_silencio.olean
+Finished setting up the environment.
+Finished replay. Found 4 declarations.
+------------------
+------------------
+------------------
+SafeVerify check passed.

@@ -1,0 +1,14 @@
+Currently running on Lean v4.36.0
+Running SafeVerify on target file: par5b_regra_lacuna.alvo.olean and submission file: par5b_regra_lacuna.olean.
+------------------
+Replaying par5b_regra_lacuna.alvo.olean
+Finished setting up the environment.
+Finished replay. Found 6 declarations.
+------------------
+Replaying par5b_regra_lacuna.olean
+Finished setting up the environment.
+Finished replay. Found 6 declarations.
+------------------
+------------------
+------------------
+SafeVerify check passed.

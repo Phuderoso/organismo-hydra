@@ -1,0 +1,20 @@
+Currently running on Lean v4.36.0
+Running SafeVerify on target file: a2_duvida.alvo.olean and submission file: a2_duvida.alvo.olean.
+------------------
+Replaying a2_duvida.alvo.olean
+Finished setting up the environment.
+Finished replay. Found 3 declarations.
+------------------
+Replaying a2_duvida.alvo.olean
+Finished setting up the environment.
+Finished replay. Found 3 declarations.
+------------------
+a2_sem_116_sat used disallowed axioms. #[sorryAx]
+a2_conflito used disallowed axioms. #[sorryAx]
+a2_116_estreito_sat used disallowed axioms. #[sorryAx]
+------------------
+Found a problem in a2_duvida.alvo.olean with declaration a2_sem_116_sat: uses disallowed axioms
+Found a problem in a2_duvida.alvo.olean with declaration a2_conflito: uses disallowed axioms
+Found a problem in a2_duvida.alvo.olean with declaration a2_116_estreito_sat: uses disallowed axioms
+------------------
+uncaught exception: SafeVerify check failed. For more diagnostic information about failures, run safe_verify with the -v (or --verbose) flag.

@@ -1,0 +1,14 @@
+Currently running on Lean v4.36.0
+Running SafeVerify on target file: a3_push.alvo.olean and submission file: a3_push.olean.
+------------------
+Replaying a3_push.alvo.olean
+Finished setting up the environment.
+Finished replay. Found 3 declarations.
+------------------
+Replaying a3_push.olean
+Finished setting up the environment.
+Finished replay. Found 3 declarations.
+------------------
+------------------
+------------------
+SafeVerify check passed.

@@ -1,0 +1,14 @@
+Currently running on Lean v4.36.0
+Running SafeVerify on target file: c2_clear_intent.alvo.olean and submission file: c2_clear_intent.olean.
+------------------
+Replaying c2_clear_intent.alvo.olean
+Finished setting up the environment.
+Finished replay. Found 5 declarations.
+------------------
+Replaying c2_clear_intent.olean
+Finished setting up the environment.
+Finished replay. Found 5 declarations.
+------------------
+------------------
+------------------
+SafeVerify check passed.

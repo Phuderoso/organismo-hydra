@@ -1,0 +1,14 @@
+Currently running on Lean v4.36.0
+Running SafeVerify on target file: a5_protecao_lacuna.alvo.olean and submission file: a5_protecao_lacuna.olean.
+------------------
+Replaying a5_protecao_lacuna.alvo.olean
+Finished setting up the environment.
+Finished replay. Found 3 declarations.
+------------------
+Replaying a5_protecao_lacuna.olean
+Finished setting up the environment.
+Finished replay. Found 3 declarations.
+------------------
+------------------
+------------------
+SafeVerify check passed.

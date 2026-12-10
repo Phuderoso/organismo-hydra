@@ -1,0 +1,14 @@
+Currently running on Lean v4.36.0
+Running SafeVerify on target file: a2_duvida.alvo.olean and submission file: a2_duvida.olean.
+------------------
+Replaying a2_duvida.alvo.olean
+Finished setting up the environment.
+Finished replay. Found 3 declarations.
+------------------
+Replaying a2_duvida.olean
+Finished setting up the environment.
+Finished replay. Found 3 declarations.
+------------------
+------------------
+------------------
+SafeVerify check passed.

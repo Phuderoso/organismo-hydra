@@ -1,0 +1,14 @@
+Currently running on Lean v4.36.0
+Running SafeVerify on target file: c1_licenca.alvo.olean and submission file: c1_licenca.olean.
+------------------
+Replaying c1_licenca.alvo.olean
+Finished setting up the environment.
+Finished replay. Found 3 declarations.
+------------------
+Replaying c1_licenca.olean
+Finished setting up the environment.
+Finished replay. Found 3 declarations.
+------------------
+------------------
+------------------
+SafeVerify check passed.

@@ -1,0 +1,14 @@
+Currently running on Lean v4.36.0
+Running SafeVerify on target file: a4_origem_recusa.alvo.olean and submission file: a4_origem_recusa.olean.
+------------------
+Replaying a4_origem_recusa.alvo.olean
+Finished setting up the environment.
+Finished replay. Found 3 declarations.
+------------------
+Replaying a4_origem_recusa.olean
+Finished setting up the environment.
+Finished replay. Found 3 declarations.
+------------------
+------------------
+------------------
+SafeVerify check passed.
